@@ -3,45 +3,54 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Help · MonoGo</title>
+<title>Help – MonoGo</title>
+<meta name="description" content="An app devoted to Go.">
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
-<header><a class="name" href="index.html">MonoGo</a><nav><a href="help.html" aria-current="page">Help</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a></nav></header>
-<div class="langs"><a href="../en/help.html" aria-current="true" hreflang="en">English</a><a href="../zh-Hans/help.html" hreflang="zh-Hans">简体中文</a><a href="../zh-Hant/help.html" hreflang="zh-Hant">繁體中文</a><a href="../ja/help.html" hreflang="ja">日本語</a><a href="../ko/help.html" hreflang="ko">한국어</a></div>
+<header class="bar">
+<a class="brand" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8.5" cy="12" r="7" fill="#000"/><circle cx="16" cy="12" r="6.4" fill="#fff" stroke="#000" stroke-width="1.4"/></svg><span>MonoGo</span></a>
+<nav><a href="help.html" aria-current="page">Help</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a></nav>
+<details class="lang"><summary>English</summary><ul><li><a href="../en/help.html" hreflang="en" lang="en" aria-current="page">English</a></li><li><a href="../zh-Hans/help.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../zh-Hant/help.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="../ja/help.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../ko/help.html" hreflang="ko" lang="ko">한국어</a></li></ul></details>
+</header>
 <main>
+<div class="help">
+<aside class="toc">
+<p><a href="#ios">iPhone and iPad</a></p><ul><li><a href="#ios-1">Playing and reviewing</a></li><li><a href="#ios-2">Playing against KataGo</a></li><li><a href="#ios-3">MonoGo AI</a></li><li><a href="#ios-4">Your profile</a></li><li><a href="#ios-5">Scoring</a></li><li><a href="#ios-6">Sharing</a></li><li><a href="#ios-7">Scanning a real board</a></li><li><a href="#ios-8">Files</a></li><li><a href="#ios-9">Editing</a></li><li><a href="#ios-10">AI analysis</a></li></ul>
+<p><a href="#mac">Mac</a></p><ul><li><a href="#mac-1">Playing and reviewing</a></li><li><a href="#mac-2">Scoring</a></li><li><a href="#mac-3">Files</a></li><li><a href="#mac-4">Export</a></li><li><a href="#mac-5">Scanning a board</a></li><li><a href="#mac-6">Editing</a></li><li><a href="#mac-7">Playing against KataGo</a></li><li><a href="#mac-8">MonoGo AI</a></li><li><a href="#mac-9">Your profile</a></li><li><a href="#mac-10">AI analysis</a></li><li><a href="#mac-11">Snapshot and sequence analysis</a></li></ul>
+</aside>
+<div>
 <h1>Help</h1>
-<p class="toc"><a href="#ios">iPhone and iPad</a><a href="#mac">Mac</a></p>
 <h2 id="ios">iPhone and iPad</h2>
 <p>An app devoted to Go: nothing on the screen but the game. It is made for three things.</p>
 <p>Getting stronger by playing: rated games against KataGo at your level move your rank, and every one is kept for you to review.</p>
 <p>Reviewing with AI: suggestions on the board, the win-rate chart and the AI Report show where a game was won and lost.</p>
 <p>Playing with friends: two players on one board, the record kept like any other game.</p>
-<h3>PLAYING AND REVIEWING</h3>
+<h3 id="ios-1">Playing and reviewing</h3>
 <p>Tap a point to play. The two stones at the top left show whose turn it is; tap them to change it. PASS passes (long-press it to resign), and the stone with a 1 shows move numbers on the stones.</p>
 <p>The bottom row steps through the game (|&lt; &lt; &gt; &gt;|; in a game with variations, long-press &lt; to go back to where the variation branches off and &gt; to go forward to the next branch point). Tap a move in the tree to jump to it; drag the tree to scroll.</p>
 <p>Long-press the last stone played, or any move in the tree, to add a comment, make a variation the main one, delete the other variations, or remove the move. Moves with a comment have a red dot in the tree; the comment's first words show in the status text, tap it to read or edit all of it.</p>
 <p>To play a friend on this device, choose Menu → Game → New Game with Opponent Local and enter both players (▾ beside a name offers yours).</p>
-<h3>PLAYING AGAINST KATAGO</h3>
+<h3 id="ios-2">Playing against KataGo</h3>
 <p>Menu → Game → New Game, Opponent KataGo: choose your color (Black, White or Nigiri) and KataGo's level. KataGo plays like a person of that rank, mistakes included. With a profile (Menu → Profile), the levels go from 5 ranks below yours to 3 above, and Rated starts a game that moves your rank, against KataGo from 3 ranks below yours to 3 above (at your own rank without MonoGo AI): 19×19, area counting, komi 7.5, no handicap, and until it ends no undo, AI, hints or stepping through the moves. With Move Confirmation on, a tap shows a see-through stone and the red Confirm plays it. After two passes KataGo counts (Accept, or Resume Play once); long-press PASS to resign. Leaving a rated game unfinished counts as a loss. Once a game against KataGo has ended, KataGo stops playing. Open a rated game from Profile to review it: Save keeps your analysis, other lines and comments with it, but the game as played can't change. Your review is also kept by itself when you leave the game or MonoGo, and the AI Report and AI Report Triage as soon as they're done.</p>
-<h3>MONOGO AI</h3>
+<h3 id="ios-3">MonoGo AI</h3>
 <p>Without MonoGo AI, MonoGo is free: open, edit and share game records (AI analysis saved in them stays in the file), play a friend, and play rated games against KataGo at your own rank, the first 10 whenever you like, then 5 a month (a game counts when it starts). MonoGo AI adds AI suggestions, Analyze Main Variation, the AI Report and AI Report Triage, practice games against KataGo, and rated games from 3 ranks below yours to 3 above, as many as you like. Without it, AI and the AI menu open MonoGo AI: subscribe monthly or yearly (the first month free) or buy it once for life; Restore Purchases brings it to another device signed in to the same Apple Account. Menu → Help → Subscription shows your plan, to change or cancel it.</p>
-<h3>YOUR PROFILE</h3>
+<h3 id="ios-4">Your profile</h3>
 <p>Menu → Profile: your name and the rank you play at now, up to 4 dan (stronger players get there by playing). Rated games against KataGo then move your rank up or down; it is provisional, shown with a ?, until 10 rated games have set it. The profile shows KataGo's levels for you, a chart of your rank and every rated game: tap one to review it. The pencil beside your name changes it. Delete Profile… deletes your name, your rank and your rated games for good; game files you saved are kept. With iCloud on, your profile and rated games are the same on your iPhone, iPad and Mac (a rated game being played stays on its device until it ends), and Delete Profile deletes them everywhere. Your profile belongs to your Game Center player, so creating it needs a sign-in (Settings → Game Center). After that, rated games work offline too; once your rank is established it goes on MonoGo's leaderboard, with achievements for your first rated win, your first dan, 10 wins in a row and new ranks, and both catch up whenever Game Center is back.</p>
-<h3>SCORING</h3>
+<h3 id="ios-5">Scoring</h3>
 <p>Tap Score at the top, or pass twice in a row. Tap groups that are dead to mark them (tap again to bring them back); territory is shaded and the count shows in the status text, with open areas estimated. Done keeps the result in the game, Cancel leaves it as it was.</p>
-<h3>SHARING</h3>
+<h3 id="ios-6">Sharing</h3>
 <p>The share button (top right) sends the SGF file or a picture of the game record with move numbers, through the iOS share sheet (Messages, Mail, AirDrop, Files). With AI on, it sends a picture of the board as the AI shows it (your label choice, or the predicted line you are viewing) with the chart.</p>
-<h3>SCANNING A REAL BOARD</h3>
+<h3 id="ios-7">Scanning a real board</h3>
 <p>Menu → Game → Scan Board: take a photo of the board (from straight above, with even light) or pick one. Choose the board size, tap the four corner points of the grid in any order, check that the red lines sit on the board's lines (tap near a corner to move it), then Read Stones. The stones open as a new game in Edit Board, so you can fix any mistakes before pressing Done.</p>
-<h3>FILES</h3>
+<h3 id="ios-8">Files</h3>
 <p>Menu → Game: Open SGF and Save As use the Files app (iCloud Drive, On My iPhone). Save writes back to the file the game came from, also after the app restarts. Files sent to MonoGo from other apps open directly.</p>
-<h3>EDITING</h3>
+<h3 id="ios-9">Editing</h3>
 <p>Menu → Edit → Edit Game Info: players, event, date, komi, rules and result.</p>
 <p>Menu → Edit → Edit Board: tap empty points to add stones and stones to remove them; the turn stones at the top pick the color. Done goes back to playing. Edits are kept as a setup position in the game, so the moves before them stay.</p>
 <p>Menu → Edit → Add Marks: pick triangle, square, circle, cross, letters or numbers at the bottom, then tap points to add or remove marks on this position.</p>
 <p>The game is kept when the app closes and comes back when it opens.</p>
-<h3>AI ANALYSIS</h3>
+<h3 id="ios-10">AI analysis</h3>
 <p>AI suggestions come from KataGo, a strong open-source Go engine. Tap AI and it starts within a few seconds (the first time after installing takes a little longer).</p>
 <p>1. Tap AI in the bottom row. Suggestions appear as colored discs, from green (best) to red (clearly worse), with the best move ringed.</p>
 <p>2. Long-press AI for the short menu: Labels (the discs show the AI's ranking of the move, the win rate or the score lead), Ownership, Analyze (Main Variation) and AI Report. Menu → AI has the same items, with Settings for the rest.</p>
@@ -57,31 +66,31 @@
 <p>Getting stronger by playing: rated games against KataGo at your level move your rank, and every one is kept for you to review.</p>
 <p>Reviewing with AI: suggestions on the board, the win-rate chart and the AI Report show where a game was won and lost; Snapshot and Sequence Analysis explain why.</p>
 <p>Playing with friends: two players on one board, the record kept like any other game.</p>
-<h3>PLAYING AND REVIEWING</h3>
+<h3 id="mac-1">Playing and reviewing</h3>
 <p>Click a point to play. The two stones in the toolbar show whose turn it is; click them to change it. Pass is in the toolbar (⇧⌘P); to resign, choose Go → Resign. Move Numbers (⌘1) shows the move number on each stone.</p>
 <p>The arrow keys step through the game: ← and → one move, ↑ to the start, ↓ to the end (the Go menu and the toolbar have the same). ⇧← goes back to where the current variation branches off, ⇧→ forward to the next branch point (also ⌥⌘← and ⌥⌘→). Click a move in the tree to jump to it; scroll the tree with the trackpad or mouse wheel.</p>
 <p>Right-click the last stone played, or any move in the tree (or hold the mouse button on it), to add a comment, make a variation the main one, delete the other variations, or remove the move. Moves with a comment have a red dot in the tree; the comment's first words show in the status text, click it to read or edit all of it (or Edit → Comment on This Move, ⌘K).</p>
 <p>To play a friend at this Mac, choose File → New Game with Opponent Local and enter both players (▾ beside a name offers yours).</p>
-<h3>SCORING</h3>
+<h3 id="mac-2">Scoring</h3>
 <p>Click Score in the toolbar (⇧⌘R), or pass twice in a row. Click groups that are dead to mark them (click again to bring them back); territory is shaded and the count shows in the status text, with open areas estimated. Done keeps the result in the game, Cancel leaves it as it was.</p>
-<h3>FILES</h3>
+<h3 id="mac-3">Files</h3>
 <p>File → New Game (⌘N), Open (⌘O), Save (⌘S) and Save As (⇧⌘S). Save writes back to the file the game came from, also after MonoGo restarts. You can also drop an SGF file on the window, or open one with MonoGo from the Finder. MonoGo keeps the current game when it quits and brings it back when it starts.</p>
-<h3>EXPORT</h3>
+<h3 id="mac-4">Export</h3>
 <p>File → Export (or Export in the toolbar): the game as SGF, with or without the AI analysis; a picture of the game record with move numbers; a picture of the board as the AI shows it, with the chart; and the AI report as a PDF, on its own or under the record of the whole game.</p>
-<h3>SCANNING A BOARD</h3>
+<h3 id="mac-5">Scanning a board</h3>
 <p>File → Scan Board (⇧⌘O), or drop a photo on the window: a photo of a real board (from straight above, with even light) or a printed diagram. Choose the board size, click the four corner points of the grid in any order, check that the red lines sit on the board's lines (click near a corner to move it), then Read Stones. The stones open as a new game in Edit Board, so you can fix any mistakes before clicking Done.</p>
-<h3>EDITING</h3>
+<h3 id="mac-6">Editing</h3>
 <p>Edit → Edit Game Info (⌥⌘I): players, event, date, komi, rules and result.</p>
 <p>Edit → Edit Board (⌥⌘B): click empty points to add stones and stones to remove them; the turn stones in the toolbar pick the color. Done goes back to playing. Edits are kept as a setup position in the game, so the moves before them stay.</p>
 <p>Edit → Add Marks (⌥⌘M): pick triangle, square, circle, cross, letters or numbers under the move tree, then click points to add or remove marks on this position.</p>
-<h3>PLAYING AGAINST KATAGO</h3>
+<h3 id="mac-7">Playing against KataGo</h3>
 <p>Go → Play Against KataGo (⌥⌘N), or File → New Game with Opponent set to KataGo: choose the board, the rules, your color (Black, White or Nigiri), and KataGo's level: 2 kyu to 4 dan, or, with a player profile (MonoGo → Player Profile…), the levels from 5 ranks below yours to 3 above. KataGo plays like a person of that rank, mistakes included. It moves after a short pause; it passes when the game is over and resigns when it is clearly lost, and stops playing once the game has ended. When both have passed, mark the dead stones and click Done to count. With a player profile, turn on Rated for a game that moves your rank, against KataGo from 3 ranks below yours to 3 above (at your own rank without MonoGo AI): 19×19, area counting, komi 7.5, no handicap, and until it ends no undo, AI, hints or stepping through the moves; KataGo counts after two passes (Accept, or Resume Play once), and leaving it unfinished counts as a loss. Open a rated game from MonoGo → Player Profile… to review it: Save (⌘S) keeps your analysis, other lines and comments with it, but the game as played can't change. Your review is also kept by itself when you leave the game or MonoGo, and the AI Report and AI Report Triage as soon as they're done.</p>
 <p>After two wins in a row, the next practice game is offered one level up; after two losses, one level down. The players and KataGo's rank are saved in the game info. AI suggestions are off during the game; turn AI on afterwards to review it. Go → Stop Playing KataGo lets you play both colors again.</p>
-<h3>MONOGO AI</h3>
+<h3 id="mac-8">MonoGo AI</h3>
 <p>Without MonoGo AI, MonoGo is free: open, edit and share game records (AI analysis saved in them stays in the file), play a friend, and play rated games against KataGo at your own rank, the first 10 whenever you like, then 5 a month (a game counts when it starts). MonoGo AI adds AI suggestions, Snapshot and Sequence Analysis, Analyze Main Variation, the AI Report and AI Report Triage, practice games against KataGo, and rated games from 3 ranks below yours to 3 above, as many as you like. Without it, AI in the toolbar and every item of the AI menu open MonoGo AI: subscribe monthly or yearly (the first month free) or buy it once for life; Restore Purchases brings it to another device signed in to the same Apple Account. MonoGo → Subscription… shows your plan, to change or cancel it.</p>
-<h3>YOUR PROFILE</h3>
+<h3 id="mac-9">Your profile</h3>
 <p>MonoGo → Player Profile…: your name and the rank you play at now, up to 4 dan (stronger players get there by playing). Rated games against KataGo then move your rank up or down; it is provisional, shown with a ?, until 10 rated games have set it. The profile shows KataGo's levels for you, a chart of your rank and every rated game: click one to review it. The pencil beside your name changes it. Delete Profile… deletes your name, your rank and your rated games for good; game files you saved are kept. With iCloud on, your profile and rated games are the same on your iPhone, iPad and Mac (a rated game being played stays on its device until it ends), and Delete Profile deletes them everywhere. Your profile belongs to your Game Center player, so creating it needs a sign-in (System Settings → Game Center). After that, rated games work offline too; once your rank is established it goes on MonoGo's leaderboard, with achievements for your first rated win, your first dan, 10 wins in a row and new ranks, and both catch up whenever Game Center is back.</p>
-<h3>AI ANALYSIS</h3>
+<h3 id="mac-10">AI analysis</h3>
 <p>AI suggestions come from KataGo, a strong open-source Go engine.</p>
 <p>1. AI → AI Settings… sets how KataGo works on this Mac. Resource use: Light (recommended) keeps the Mac responsive; Balanced and Maximum are faster but use more of the Mac; Custom lets you choose each setting. Search depth: Recommended answers in a second or two; Deep and Very deep are more accurate and consider more moves, and the window shows how long they take on this Mac.</p>
 <p>2. Click Start KataGo to check, then Save. KataGo starts with the first analysis and runs until MonoGo quits.</p>
@@ -92,12 +101,14 @@
 <p>Analysis stays with the game: Save stores it in the SGF file, so the game shows it later without analyzing again. Save As can leave it out for a clean file to share.</p>
 <p>Once every position of the main variation is analyzed, AI → AI Report (⌥⌘R) shows, for Black and White, how often the move played was the AI's 1st, 2nd or 3rd choice, and lists the bad moves by how much the player lost: sub-optimal (10% win rate or 3 points), mistake (20% or 6) and blunder (30% or 9). Click a kind to show or hide it, a move to go to it; Export PDF saves the report with the kinds shown, on its own or under the record of the whole game. The chart marks them with dots: yellow, orange and red. The report is saved with the analysis. It also shows in the column beside the board, under the chart, as the AI Report section: click its heading to open or fold it (folded, it shows each player's share of top-3 moves).</p>
 <p>For a game you played (your profile's name as Black or White), AI → AI Report Triage takes the place of Analyze Main Variation once the main variation is analyzed. It adds an AI Report Triage section to the report: your moves outside KataGo's top 3 choices, each with the move players of your rank, 2 ranks above and 4 ranks above would most likely play there. Lowlights are the moves that cost you (sub-optimal or worse); Hindsights cost little, but stronger players would play elsewhere. Click one to go there: Snapshot Analysis opens with those ranks' choices, and the board marks the move you played (pale), KataGo's choice 1 (a red △) and each rank's choice.</p>
-<h3>SNAPSHOT AND SEQUENCE ANALYSIS</h3>
+<h3 id="mac-11">Snapshot and sequence analysis</h3>
 <p>AI → Snapshot Analysis (⌥⌘Y) explains the current position. First click up to 3 empty points you'd consider (click again to remove one), then Explain in the bar under the move tree, or ⌥⌘Y again. The side column has a tab for the move played next, each of your moves, KataGo's top choices and the moves players of your rank and stronger would most likely choose: each shows its line on the board, numbered, with the points it changes shaded, and says how good it is. Export… saves it all as a PDF.</p>
 <p>AI → Sequence Analysis (⌥⌘E) judges a series of moves: click up to 10 moves from here, in order and for both sides (or Game's Moves to take the game's next moves), then Analyze. The side column grades each step; choose one to see its position with the move and the best answer. Export… saves it as a PDF.</p>
 <p>Both work with AI suggestions on or off.</p>
-<p class="muted">Questions or problems: write to <span class="todo">[contact address to come]</span>.</p>
+<p class="contact">Questions or problems: write to <span class="todo">[contact address to come]</span>.</p>
+</div>
+</div>
 </main>
-<footer>© 2026 MonoGo</footer>
+<footer><span>MonoGo</span><a href="help.html">Help</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><span class="copy">© 2026</span></footer>
 </body>
 </html>
