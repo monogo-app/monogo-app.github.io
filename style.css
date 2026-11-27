@@ -101,6 +101,10 @@ figcaption { margin-top: 14px; color: var(--quiet); font-size: 14px; text-align:
 sup.paid { font: 600 0.55em/0 var(--sans); margin-left: 2px; }
 sup.paid a { text-decoration: none; }
 .topics sup { font-size: 0.75em; margin-left: 2px; }
+/* The plans, set apart at the end: the serif, inside a thin frame */
+.topics li.plan { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--line); }
+.topics li.plan a { font-family: var(--serif); font-style: italic; border: 1px solid var(--ink); color: var(--ink); }
+.topics li.plan a[aria-current] { color: var(--paper); }
 .footnote { margin-top: 30px; padding-top: 12px; border-top: 1px solid var(--line); color: var(--quiet); font-size: 14px; }
 .pager { display: flex; justify-content: space-between; gap: 20px; margin-top: 44px; font-size: 15px; }
 .todo { background: #ffe58a; color: var(--ink); padding: 0 4px; border-radius: 3px; }
@@ -119,6 +123,7 @@ footer .copy { margin-left: auto; }
   .help { grid-template-columns: 1fr; gap: 0; }
   .topics { position: static; display: flex; gap: 6px; overflow-x: auto; padding: 24px 0 6px; white-space: nowrap; }
   .topics a { padding: 6px 12px; border: 1px solid var(--line); }
+  .topics li.plan { margin: 0 0 0 10px; padding: 0 0 0 16px; border-top: 0; border-left: 1px solid var(--line); }
   figure { padding: 12px; margin: 20px -6px 26px; }
   .platforms-notes { grid-template-columns: 1fr; }
   .toc { position: static; padding-top: 30px; }
