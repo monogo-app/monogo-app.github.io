@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MonoGo</title>
+<link rel="stylesheet" href="style.css">
+<script>
+(function () {
+  var l = (navigator.languages && navigator.languages[0]) || navigator.language || "en";
+  l = l.toLowerCase();
+  var to = "en";
+  if (l.indexOf("zh") === 0) to = (l.indexOf("hant") >= 0 || /-(tw|hk|mo)/.test(l)) ? "zh-Hant" : "zh-Hans";
+  else if (l.indexOf("ja") === 0) to = "ja";
+  else if (l.indexOf("ko") === 0) to = "ko";
+  location.replace(to + "/index.html");
+})();
+</script>
+</head>
+<body>
+<main><h1>MonoGo</h1><p><a href="en/index.html">English</a> · <a href="zh-Hans/index.html">简体中文</a> · <a href="zh-Hant/index.html">繁體中文</a> · <a href="ja/index.html">日本語</a> · <a href="ko/index.html">한국어</a></p></main>
+</body>
+</html>
