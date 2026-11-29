@@ -21,7 +21,7 @@ a:hover { text-decoration-thickness: 2px; }
 
 .bar { max-width: 1040px; margin: 0 auto; padding: 22px 28px; display: flex; align-items: center; gap: 28px; }
 .brand { display: flex; align-items: center; gap: 10px; font: 600 19px/1 var(--serif); text-decoration: none; margin-right: auto; }
-.brand svg { width: 22px; height: 22px; }
+.brand img { width: 28px; height: 28px; display: block; }
 .bar nav { display: flex; gap: 24px; font-size: 15px; }
 .bar nav a { text-decoration: none; color: var(--quiet); }
 .bar nav a:hover, .bar nav a[aria-current] { color: var(--ink); }
