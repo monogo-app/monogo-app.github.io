@@ -26,7 +26,8 @@ a:hover { text-decoration-thickness: 2px; }
 .bar nav a { text-decoration: none; color: var(--quiet); }
 .bar nav a:hover, .bar nav a[aria-current] { color: var(--ink); }
 .lang { position: relative; font-size: 15px; }
-.lang summary { list-style: none; cursor: pointer; color: var(--quiet); padding: 4px 0; }
+.lang summary { list-style: none; cursor: pointer; color: var(--quiet); padding: 4px 0; display: inline-flex; align-items: center; gap: 6px; }
+.lang summary svg { width: 17px; height: 17px; flex: none; }
 .lang summary::-webkit-details-marker { display: none; }
 .lang summary::after { content: ""; display: inline-block; width: 6px; height: 6px; margin-left: 8px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: translateY(-3px) rotate(45deg); }
 .lang[open] summary { color: var(--ink); }
