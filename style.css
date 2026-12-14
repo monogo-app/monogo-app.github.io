@@ -53,6 +53,9 @@ p { margin: 0 0 14px; }
 .hero p.promo { max-width: 34em; }
 .hero .platforms { color: var(--quiet); font-size: 15px; }
 .board { width: 100%; height: auto; display: block; }
+/* The artwork: 素弈 written on a Go board, on its own sheet of paper */
+.art { width: 100%; height: auto; aspect-ratio: 1; display: block; border-radius: 16px; background: #f3f0ec; object-fit: cover; }
+footer .seal { height: 22px; width: auto; vertical-align: -6px; margin-right: 10px; }
 
 .compare { width: 100%; max-width: 760px; border-collapse: separate; border-spacing: 0; margin: 8px 0 20px; font-size: 16px; }
 .compare th, .compare td { padding: 14px 16px; text-align: left; vertical-align: middle; border-bottom: 1px solid var(--line); }
@@ -121,7 +124,7 @@ footer .copy { margin-left: auto; }
   .bar nav { order: 3; width: 100%; gap: 20px; }
   main { padding: 0 20px; }
   .hero { grid-template-columns: 1fr; padding-top: 20px; gap: 26px; }
-  .board { max-width: 340px; }
+  .board, .art { max-width: 340px; }
   .help { grid-template-columns: 1fr; gap: 0; }
   .topics { position: static; display: flex; gap: 6px; overflow-x: auto; padding: 24px 0 6px; white-space: nowrap; }
   .topics a { padding: 6px 12px; border: 1px solid var(--line); }
