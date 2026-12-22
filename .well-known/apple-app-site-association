@@ -1,0 +1,21 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "6N76TSHR8V.hetongdi.monogo"
+        ],
+        "components": [
+          {
+            "/": "/play",
+            "comment": "a game's QR code"
+          },
+          {
+            "/": "/play/*",
+            "comment": "a game's QR code"
+          }
+        ]
+      }
+    ]
+  }
+}
