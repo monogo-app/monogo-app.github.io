@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>MonoGo</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" type="image/png" href="../icon.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="apple-itunes-app" content="app-id=6839049971">
+<style>.play { max-width: 34em; margin: 0 auto; padding: 24px 0 48px; } .play .store { margin: 22px 0 34px; } .play .code { font: 600 34px/1.2 var(--sans); letter-spacing: 0.08em; font-variant-numeric: tabular-nums; } .play .code .r { font-size: 17px; letter-spacing: 0; font-weight: 400; color: var(--quiet); }</style>
+</head>
+<body>
+<header class="bar"><a class="brand" href="../en/index.html"><img src="../icon.png" width="28" height="28" alt=""><span>MonoGo</span></a></header>
+<main>
+<section class="play" lang="en" data-lang="en" hidden>
+<h1>Join a game of Go</h1>
+<p>This code is for a game in MonoGo. Get MonoGo from the App Store, then scan the code again.</p>
+<p class="store"><a href="https://apps.apple.com/app/id6839049971"><img src="../badges/app-store-en.svg" height="40" alt="Download on the App Store"></a></p>
+<p class="have">Already have MonoGo? Open it and choose Online Games → Join by Code, then enter:</p>
+<p class="code"><span class="c"></span> <span class="r" hidden>(a Rengo game)</span></p>
+</section>
+<section class="play" lang="zh-Hans" data-lang="zh-Hans" hidden>
+<h1>加入一局围棋</h1>
+<p>这是素弈里的一局对局。请先从 App Store 获取素弈，然后再次扫码。</p>
+<p class="store"><a href="https://apps.apple.com/app/id6839049971"><img src="../badges/app-store-zh-Hans.svg" height="40" alt="在 App Store 下载"></a></p>
+<p class="have">已经安装了素弈？打开后选择“在线对局 → 凭对局码加入”，输入：</p>
+<p class="code"><span class="c"></span> <span class="r" hidden>（联棋）</span></p>
+</section>
+<section class="play" lang="zh-Hant" data-lang="zh-Hant" hidden>
+<h1>加入一局圍棋</h1>
+<p>這是素弈裡的一局對局。請先從 App Store 取得素弈，然後再次掃碼。</p>
+<p class="store"><a href="https://apps.apple.com/app/id6839049971"><img src="../badges/app-store-zh-Hant.svg" height="40" alt="在 App Store 下載"></a></p>
+<p class="have">已經安裝了素弈？打開後選擇「線上對局 → 憑對局碼加入」，輸入：</p>
+<p class="code"><span class="c"></span> <span class="r" hidden>（聯棋）</span></p>
+</section>
+<section class="play" lang="ja" data-lang="ja" hidden>
+<h1>碁の対局に参加</h1>
+<p>これは素碁の対局のコードです。App Store から素碁を入手して、もう一度コードを読み取ってください。</p>
+<p class="store"><a href="https://apps.apple.com/app/id6839049971"><img src="../badges/app-store-ja.svg" height="40" alt="App Storeからダウンロード"></a></p>
+<p class="have">素碁をお持ちの方は、「オンライン対局 → コードで参加」を選んで次のコードを入力してください：</p>
+<p class="code"><span class="c"></span> <span class="r" hidden>（連碁）</span></p>
+</section>
+<section class="play" lang="ko" data-lang="ko" hidden>
+<h1>바둑 대국에 참가</h1>
+<p>MonoGo 대국의 코드입니다. App Store에서 MonoGo를 받은 뒤 코드를 다시 스캔하세요.</p>
+<p class="store"><a href="https://apps.apple.com/app/id6839049971"><img src="../badges/app-store-ko.svg" height="40" alt="App Store에서 다운로드"></a></p>
+<p class="have">이미 MonoGo가 있다면 '온라인 대국 → 코드로 참가'를 고르고 다음 코드를 입력하세요:</p>
+<p class="code"><span class="c"></span> <span class="r" hidden>(렌고)</span></p>
+</section>
+</main>
+<script>
+(function () {
+  var l = ((navigator.languages && navigator.languages[0]) || navigator.language || "en").toLowerCase();
+  var to = "en";
+  if (l.indexOf("zh") === 0) to = (l.indexOf("hant") >= 0 || /-(tw|hk|mo)/.test(l)) ? "zh-Hant" : "zh-Hans";
+  else if (l.indexOf("ja") === 0) to = "ja";
+  else if (l.indexOf("ko") === 0) to = "ko";
+  var q = new URLSearchParams(location.search), c = (q.get("c") || "").replace(/\D/g, "").slice(0, 4);
+  var s = document.querySelector('.play[data-lang="' + to + '"]');
+  s.hidden = false;
+  document.documentElement.lang = s.getAttribute("lang");
+  if (c.length === 4) { s.querySelector(".c").textContent = c; if (q.get("r") === "1") s.querySelector(".r").hidden = false; }
+  else { s.querySelector(".have").hidden = true; s.querySelector(".code").hidden = true; }
+})();
+</script>
+</body>
+</html>
